@@ -398,6 +398,12 @@ h3 {
   margin-bottom: 0;
 }
 
+.page-heading .profile-links {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.91rem;
+}
+
 .content-section {
   margin-top: clamp(3.8rem, 7vw, 6rem);
 }
